@@ -1,0 +1,1 @@
+{"version":3,"file":"profesor.d.ts","sourceRoot":"","sources":["../../src/Classes/profesor.ts"],"names":[],"mappings":"AAAA,OAAM,EAAE,OAAO,EAAE,MAAM,cAAc,CAAC;AAEtC,qBAAa,QAAS,SAAQ,OAAO;IAQtB,OAAO,EAAE,MAAM;gBANtB,MAAM,EAAE,MAAM,EACd,QAAQ,EAAE,MAAM,EAChB,IAAI,EAAE,MAAM,EACZ,SAAS,EAAE,MAAM,EACjB,WAAW,EAAE,OAAO,EACpB,eAAe,EAAE,IAAI,EACd,OAAO,EAAE,MAAM;IAK1B,WAAW;CAGd"}

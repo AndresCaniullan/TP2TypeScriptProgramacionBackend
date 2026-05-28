@@ -1,0 +1,1 @@
+{"version":3,"file":"Ipersona.d.ts","sourceRoot":"","sources":["../../src/Interfaces/Ipersona.ts"],"names":[],"mappings":"AAAA,MAAM,WAAW,QAAQ,CAAC,CAAC;IACzB,MAAM,EAAE,MAAM,CAAC;IACf,QAAQ,EAAE,MAAM,CAAC;IACjB,IAAI,EAAE,MAAM,CAAC;IACb,SAAS,EAAE,MAAM,CAAC;IAClB,WAAW,EAAE,OAAO,CAAC;IACrB,eAAe,EAAE,CAAC,CAAC;IAEnB,WAAW,IAAI,IAAI,CAAC;CACrB"}
